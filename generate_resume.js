@@ -214,6 +214,6 @@ const doc = new Document({
 });
 
 Packer.toBuffer(doc).then(buffer => {
-  fs.writeFileSync("/mnt/user-data/outputs/Anmol_Sharma_Brookfield_Resume.docx", buffer);
+  fs.writeFileSync("/workspace/Anmol_Sharma_Brookfield_Resume.docx", buffer);
   console.log("Done.");
 });
